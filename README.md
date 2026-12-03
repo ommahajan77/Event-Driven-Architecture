@@ -6,7 +6,7 @@
 
 A modern SaaS starter template built with **Next.js**, **Clerk**, **NeonDB**, and **Prisma**, exploring event-driven architecture in full-stack applications.
 
-Currently under active development while following the Event-Driven Architecture course by **Hitesh Choudhary**, this project demonstrates how to decouple authentication events from database synchronization using webhooks and Svix signature verification.
+Currently under active development , this project demonstrates how to decouple authentication events from database synchronization using webhooks and Svix signature verification.
 
 ## Tech Stack
 
