@@ -2,7 +2,7 @@
 import { clerkMiddleware, clerkClient } from "@clerk/nextjs/server";
 import { NextResponse } from "next/server";
 
-/*
+
 
 const publicRoutes = ["/", "/api/webhook/register", "/sign-in", "/sign-up"];
 
@@ -49,9 +49,7 @@ export default clerkMiddleware(async (auth, req) => {
     }
   }
 });
-*/
 
-export default clerkMiddleware();
 
 
 export const config = {
